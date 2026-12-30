@@ -1,4 +1,3 @@
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/afbbb53b-3abd-4fa7-940a-e089f55fe8f6" /># exp_3_vi_characteristics_of_gunn_oscillator
 
 # Experiment 3 — V–I Characteristics of Gunn Oscillator
 
